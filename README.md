@@ -62,7 +62,7 @@ Portions of this R Shiny application—including UI layout, interactive Shiny/Pl
 
 If you use this script or workflow in your research, please cite the accompanying manuscript and/or repository:
 
-* **Software / Repository:** [Roth, A.] (2026). *FluoroTES — ICP-MS Speciation Batch Processor* [R Shiny script]. GitHub. `https://github.com/[your-username]/[your-repo-name]`
+* **Software / Repository:** [Roth, A.] (2026). *FluoroTES — ICP-MS Speciation Batch Processor* [R Shiny script]. GitHub. https://github.com/andiroth99/HaloTES
 * **Associated Manuscript:** To be submitted.
 
 ## Software & Package References
