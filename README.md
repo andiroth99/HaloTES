@@ -56,7 +56,7 @@ shiny::runApp("app.R")
 
 ## AI Assistance Disclaimer
 
-Portions of this R Shiny application—including UI layout, interactive Shiny/Plotly observers, instrument data parsers, deterministic ANCOVA variance adjustment logic, FWHM resolution R<sub>s</sub> calculation, and documentation—were developed and refined with assistance from **Google Gemini**. All code, statistical methods, and analytical outputs were reviewed and tested by the human author(s), who retain full responsibility for the software.
+Portions of this R Shiny application—including UI layout, interactive Shiny/Plotly observers, instrument data parsers, deterministic ANCOVA variance adjustment logic, FWHM resolution R<sub>s</sub> calculation, and documentation—were developed and refined with assistance from **Google Gemini**. All code, statistical methods, and analytical outputs were reviewed and tested by the human author(s).
 
 ## How to Cite
 
